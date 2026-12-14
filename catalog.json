@@ -1,12 +1,21 @@
 {
-  "version": 1,
+  "version": 2,
   "apps": [
     {
-      "id": "app-de-prueba",
-      "name": "App de prueba",
-      "description": "Aplicación de ejemplo para comprobar el catálogo, la instalación y las actualizaciones.",
-      "icon": "🧪",
-      "version": "1.0.0"
+      "id": "notas",
+      "name": "Notas de prueba",
+      "description": "App de prueba para comprobar la instalación y las actualizaciones automáticas.",
+      "icon": "📝",
+      "version": "1.0.0",
+      "latest": {
+        "version": "1.0.0",
+        "url": "https://github.com/JonathanPinaIA/Mi-launcher-JP-IA/releases/download/notas-v1.0.0/notas-1.0.0.jpapp",
+        "sha256": "62fa230c6add68a4a72007cff0660a43b7f26df48326a6836c58691e60f1be91",
+        "size": 2894,
+        "minLauncher": null,
+        "notes": "Primera versión.",
+        "publishedAt": "2026-12-14T03:08:07.859Z"
+      }
     }
   ]
 }
