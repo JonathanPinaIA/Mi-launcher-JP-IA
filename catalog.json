@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "apps": [
+    {
+      "id": "app-de-prueba",
+      "name": "App de prueba",
+      "description": "Aplicación de ejemplo para comprobar el catálogo, la instalación y las actualizaciones.",
+      "icon": "🧪",
+      "version": "1.0.0"
+    }
+  ]
+}

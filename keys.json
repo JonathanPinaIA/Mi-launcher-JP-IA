@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "keys": [
+    {
+      "lookup": "507781991f5127cf8336826b68c92d10",
+      "salt": "oONDu07VUgMVic+WTzLNLA==",
+      "check": "203178bc5b426176181f37fee53ca9c8a4836d9847af64d592a64e4f00347851",
+      "wrapped": {
+        "iv": "/ot+QMO0sdUoZJ+7",
+        "tag": "9QQI9H7JsyBHB8g6Ourkfw==",
+        "data": "z98lfQhG5gVKFPQsvQ//CdLejmDaraenaeYhBb7eHW0="
+      },
+      "status": "active",
+      "expires": null,
+      "createdAt": "2026-12-14T01:56:23.493Z"
+    }
+  ]
+}
