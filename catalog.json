@@ -6,15 +6,15 @@
       "name": "Notas de prueba",
       "description": "App de prueba para comprobar la instalación y las actualizaciones automáticas.",
       "icon": "📝",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "latest": {
-        "version": "1.0.1",
-        "url": "https://github.com/JonathanPinaIA/Mi-launcher-JP-IA/releases/download/notas-v1.0.1/notas-1.0.1.jpapp",
-        "sha256": "bdf36a28fa0ac3a6061aab537a87b54ed8ad766df8b062c2f4966fdce0955218",
-        "size": 2887,
+        "version": "1.1.0",
+        "url": "https://github.com/JonathanPinaIA/Mi-launcher-JP-IA/releases/download/notas-v1.1.0/notas-1.1.0.jpapp",
+        "sha256": "6a5b868a9738d57d7e764f68238d4aca0e9b378055a66090bbe2404f9ad79e07",
+        "size": 2849,
         "minLauncher": "0.3.0",
-        "notes": "Nuevo diseño con la identidad visual de Jonathan Piña IA.",
-        "publishedAt": "2026-12-14T03:21:21.932Z"
+        "notes": "",
+        "publishedAt": "2026-12-14T12:03:21.886Z"
       }
     }
   ],
