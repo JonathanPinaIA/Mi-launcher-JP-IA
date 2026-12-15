@@ -2,6 +2,22 @@
   "version": 2,
   "apps": [
     {
+      "id": "obra",
+      "name": "Gestión de Obra",
+      "description": "Planos con observaciones, fotos antes y después, visitas y avance por oficio. Los datos se guardan en la carpeta que elijas (en tu PC o en tu nube).",
+      "icon": "🏗️",
+      "version": "1.0.0",
+      "latest": {
+        "version": "1.0.0",
+        "url": "https://github.com/JonathanPinaIA/Mi-launcher-JP-IA/releases/download/obra-v1.0.0/obra-1.0.0.jpapp",
+        "sha256": "6a02c040f81398599b1add5a862a37b4e5706f479c622b65da9e2f33dbf20423",
+        "size": 530038,
+        "minLauncher": "0.6.0",
+        "notes": "Primera versión dentro del launcher. Funciona en ordenador y tablet Windows, con la cámara del equipo para las fotos. Los datos se guardan en la carpeta que elijas y se pueden compartir con tu equipo.",
+        "publishedAt": "2026-12-15T23:50:42.339Z"
+      }
+    },
+    {
       "id": "gestion",
       "name": "Gestión Estudio",
       "description": "Proyectos, horas, facturas, equipo y obra de tu estudio, en una carpeta que podéis compartir.",
