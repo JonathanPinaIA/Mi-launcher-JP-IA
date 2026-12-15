@@ -13,6 +13,19 @@
       "status": "active",
       "expires": "2027-01-20T23:59:59.000Z",
       "createdAt": "2026-12-15T21:02:44.658Z"
+    },
+    {
+      "lookup": "c96888da85fc4cec4e1c7b6a401196e0",
+      "salt": "ltDFCV46FN2cfyB5+BBj5A==",
+      "check": "52d0262ac2e5236502a8da73760641d570bfdd3c35f81b2dc6e3d0f8ebc2ca6e",
+      "wrapped": {
+        "iv": "w9YnsfQSHKeE/oaJ",
+        "tag": "mKaJXwlxv7yTt4R9OokRcA==",
+        "data": "FQTsmt64u/FGPn83FJOw69rN5jygcp7MrEdVgyM2tzI="
+      },
+      "status": "active",
+      "expires": "2027-01-20T23:59:59.000Z",
+      "createdAt": "2026-12-15T21:23:40.553Z"
     }
   ]
 }
