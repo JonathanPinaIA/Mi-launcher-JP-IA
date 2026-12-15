@@ -2,6 +2,22 @@
   "version": 2,
   "apps": [
     {
+      "id": "gestion",
+      "name": "Gestión Estudio",
+      "description": "Proyectos, horas, facturas, equipo y obra de tu estudio, en una carpeta que podéis compartir.",
+      "icon": "📐",
+      "version": "1.0.0",
+      "latest": {
+        "version": "1.0.0",
+        "url": "https://github.com/JonathanPinaIA/Mi-launcher-JP-IA/releases/download/gestion-v1.0.0/gestion-1.0.0.jpapp",
+        "sha256": "719171e2a5f5e86fe7b5fb180e9e6099f8f97ef264e79339d7242291ebbbaeb2",
+        "size": 160278,
+        "minLauncher": "0.5.0",
+        "notes": "Primera versión dentro del launcher. Los datos se guardan en la carpeta que elijas (en tu PC o en tu nube) y se pueden compartir con tu equipo.",
+        "publishedAt": "2026-12-15T22:42:14.543Z"
+      }
+    },
+    {
       "id": "notas",
       "name": "Notas de prueba",
       "description": "App de prueba para comprobar la instalación y las actualizaciones automáticas.",
