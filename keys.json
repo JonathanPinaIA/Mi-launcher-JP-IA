@@ -1,4 +1,18 @@
 {
   "version": 1,
-  "keys": []
+  "keys": [
+    {
+      "lookup": "5863c8d85dd48a9b3af8b6df9ebbe386",
+      "salt": "8zI5V+QcZF9DL/NuZ8KkPQ==",
+      "check": "0fba11ee7c0e6df8a4c51cb39552941ae581801bca14078605798887d9a08c53",
+      "wrapped": {
+        "iv": "QPNBLana6vj7UVxZ",
+        "tag": "AsWi4G9dg5ri4X/85UPIjQ==",
+        "data": "9cbjesIQapgZHUksHmoLZWRHXUwCgnVvmpXbUS0PnYc="
+      },
+      "status": "active",
+      "expires": "2027-01-20T23:59:59.000Z",
+      "createdAt": "2026-12-15T21:02:44.658Z"
+    }
+  ]
 }
