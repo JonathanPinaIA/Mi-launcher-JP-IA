@@ -46,5 +46,15 @@
       "text": "Tenemos todo nuevo aqui sobre la",
       "date": "2026-12-15T21:08:34.552Z"
     }
-  ]
+  ],
+  "launcher": {
+    "version": "0.4.0",
+    "notes": "Nuvo launcher",
+    "publishedAt": "2026-12-15T21:40:10.431Z",
+    "windows": {
+      "url": "https://github.com/JonathanPinaIA/Mi-launcher-JP-IA/releases/download/launcher-v0.4.0/Instalar-Mi-Launcher-JP-IA-0.4.0.exe",
+      "sha256": "9a0956b87131ea43ed7e1ba46acf597e6de72cb65b09d20dbe8d4f68a09dbb04",
+      "size": 121483690
+    }
+  }
 }
