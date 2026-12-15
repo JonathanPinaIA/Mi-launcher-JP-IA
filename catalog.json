@@ -16,6 +16,22 @@
         "notes": "",
         "publishedAt": "2026-12-14T12:03:21.886Z"
       }
+    },
+    {
+      "id": "tareas",
+      "name": "Tareas de prueba",
+      "description": "Segunda app de prueba para ver cómo se ven varias apps juntas.",
+      "icon": "✅",
+      "version": "1.0.0",
+      "latest": {
+        "version": "1.0.0",
+        "url": "https://github.com/JonathanPinaIA/Mi-launcher-JP-IA/releases/download/tareas-v1.0.0/tareas-1.0.0.jpapp",
+        "sha256": "0c9dcb5e96fc4aca1fa4d137423925eba58c49b9ca64555f2829589702737301",
+        "size": 2835,
+        "minLauncher": "0.3.0",
+        "notes": "",
+        "publishedAt": "2026-12-15T21:08:09.422Z"
+      }
     }
   ],
   "support": {
