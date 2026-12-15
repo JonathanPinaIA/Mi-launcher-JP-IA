@@ -48,13 +48,13 @@
     }
   ],
   "launcher": {
-    "version": "0.4.0",
-    "notes": "Nuvo launcher",
-    "publishedAt": "2026-12-15T21:40:10.431Z",
+    "version": "0.4.1",
+    "notes": "",
+    "publishedAt": "2026-12-15T21:54:43.512Z",
     "windows": {
-      "url": "https://github.com/JonathanPinaIA/Mi-launcher-JP-IA/releases/download/launcher-v0.4.0/Instalar-Mi-Launcher-JP-IA-0.4.0.exe",
-      "sha256": "9a0956b87131ea43ed7e1ba46acf597e6de72cb65b09d20dbe8d4f68a09dbb04",
-      "size": 121483690
+      "url": "https://github.com/JonathanPinaIA/Mi-launcher-JP-IA/releases/download/launcher-v0.4.1/Instalar-Mi-Launcher-JP-IA-0.4.1.exe",
+      "sha256": "b558231709066fe57d47d60d1867fdb62f43bf37ee5d103188763168d278e369",
+      "size": 121483626
     }
   }
 }
