@@ -64,13 +64,13 @@
     }
   ],
   "launcher": {
-    "version": "0.4.1",
+    "version": "0.5.0",
     "notes": "",
-    "publishedAt": "2026-12-15T21:54:43.512Z",
+    "publishedAt": "2026-12-15T22:44:32.183Z",
     "windows": {
-      "url": "https://github.com/JonathanPinaIA/Mi-launcher-JP-IA/releases/download/launcher-v0.4.1/Instalar-Mi-Launcher-JP-IA-0.4.1.exe",
-      "sha256": "b558231709066fe57d47d60d1867fdb62f43bf37ee5d103188763168d278e369",
-      "size": 121483626
+      "url": "https://github.com/JonathanPinaIA/Mi-launcher-JP-IA/releases/download/launcher-v0.5.0/Instalar-Mi-Launcher-JP-IA-0.5.0.exe",
+      "sha256": "4fd08dad61216265fa3fb5402acc34d2f86ff599a086a1a98a8a9f79513249af",
+      "size": 121488251
     }
   }
 }
