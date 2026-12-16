@@ -50,6 +50,22 @@
       }
     },
     {
+      "id": "presupuestos",
+      "name": "Presupuestos",
+      "description": "Estimaciones y presupuestos detallados de obras de interiores, con una biblioteca de precios compartida por el equipo.",
+      "icon": "🧾",
+      "version": "1.0.0",
+      "latest": {
+        "version": "1.0.0",
+        "url": "https://github.com/JonathanPinaIA/Mi-launcher-JP-IA/releases/download/presupuestos-v1.0.0/presupuestos-1.0.0.jpapp",
+        "sha256": "ce92cb02e80831030028bb9d61b57730aca4da2bcb529369bf0d70762b787d15",
+        "size": 105268,
+        "minLauncher": "0.8.0",
+        "notes": "Primera versión de Presupuestos: estimación rápida por lotes y por zonas; presupuesto detallado por zonas y lotes, con versiones; exportación a PDF y Excel con el logo y los colores de tu empresa; biblioteca de precios compartida que se guarda sola; asistente de IA que propone partidas a partir de tus notas o de un plano (tú validas cada una); y dictado por voz en el ordenador.",
+        "publishedAt": "2026-12-16T22:56:50.478Z"
+      }
+    },
+    {
       "id": "tareas",
       "name": "Tareas de prueba",
       "description": "Segunda app de prueba para ver cómo se ven varias apps juntas.",
