@@ -34,6 +34,22 @@
       }
     },
     {
+      "id": "notas",
+      "name": "Notas de prueba",
+      "description": "App de prueba para comprobar la instalación y las actualizaciones automáticas.",
+      "icon": "📝",
+      "version": "1.1.0",
+      "latest": {
+        "version": "1.1.0",
+        "url": "https://github.com/JonathanPinaIA/Mi-launcher-JP-IA/releases/download/notas-v1.1.0/notas-1.1.0.jpapp",
+        "sha256": "6a5b868a9738d57d7e764f68238d4aca0e9b378055a66090bbe2404f9ad79e07",
+        "size": 2849,
+        "minLauncher": "0.3.0",
+        "notes": "",
+        "publishedAt": "2026-12-19T23:21:45.512Z"
+      }
+    },
+    {
       "id": "presupuestos",
       "name": "Presupuestos",
       "description": "Estimaciones y presupuestos detallados de obras de interiores, con una biblioteca de precios compartida por el equipo.",
