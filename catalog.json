@@ -73,6 +73,12 @@
   },
   "announcements": [
     {
+      "id": "mxv1l7xa",
+      "title": "Nueva applicaction descargala",
+      "text": "Holaaaa",
+      "date": "2026-12-19T23:22:28.318Z"
+    },
+    {
       "id": "mxqqkceo",
       "title": "New app Presupuestos",
       "text": "Necesario para la app Presupuestos: IA, dictado por voz y base de precios compartida.»\nTarda unos minutos, porque sube 337 MB.",
