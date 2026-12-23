@@ -6,15 +6,15 @@
       "name": "Asistente de Proyectos",
       "description": "Cuestionarios, análisis y entregables para proyectos de interiorismo, con editor de organigramas. Datos en la carpeta que elijas, compartidos con tu equipo.",
       "icon": "📐",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "latest": {
-        "version": "0.2.0",
-        "url": "https://github.com/JonathanPinaIA/Mi-launcher-JP-IA/releases/download/asistente-v0.2.0/asistente-0.2.0.jpapp",
-        "sha256": "2f871703982c020b8dbe12354304f9e636d1545c3b9b7508f030620c36945bc0",
-        "size": 254471,
+        "version": "0.2.1",
+        "url": "https://github.com/JonathanPinaIA/Mi-launcher-JP-IA/releases/download/asistente-v0.2.1/asistente-0.2.1.jpapp",
+        "sha256": "617f09cad076ba28ea0f5d743b23a488b47f46bf3e96f86343a625d04664b282",
+        "size": 254544,
         "minLauncher": "0.8.0",
-        "notes": "Primera versión dentro del launcher: sectores y proyectos, notas y respuestas del cliente, chat con la IA del launcher (Claude), editor de organigramas con la misma apariencia que tu app original, y modo claro/oscuro.",
-        "publishedAt": "2026-12-23T11:21:17.758Z"
+        "notes": "Corregido el error de esquema JSON al usar el chat y el cuestionario con la IA (additionalProperties). Soporte multi-proveedor (Anthropic, OpenAI y compatibles).",
+        "publishedAt": "2026-12-23T12:37:53.327Z"
       }
     },
     {
