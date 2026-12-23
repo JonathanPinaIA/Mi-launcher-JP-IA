@@ -6,15 +6,15 @@
       "name": "Asistente de Proyectos",
       "description": "Cuestionarios, análisis y entregables para proyectos de interiorismo, con editor de organigramas. Datos en la carpeta que elijas, compartidos con tu equipo.",
       "icon": "📐",
-      "version": "0.2.1",
+      "version": "0.3.0",
       "latest": {
-        "version": "0.2.1",
-        "url": "https://github.com/JonathanPinaIA/Mi-launcher-JP-IA/releases/download/asistente-v0.2.1/asistente-0.2.1.jpapp",
-        "sha256": "617f09cad076ba28ea0f5d743b23a488b47f46bf3e96f86343a625d04664b282",
-        "size": 254544,
+        "version": "0.3.0",
+        "url": "https://github.com/JonathanPinaIA/Mi-launcher-JP-IA/releases/download/asistente-v0.3.0/asistente-0.3.0.jpapp",
+        "sha256": "224f11b6e96723934b65626447226ece7e3c0289e4537e2577817710761a5492",
+        "size": 275405,
         "minLauncher": "0.8.0",
-        "notes": "Corregido el error de esquema JSON al usar el chat y el cuestionario con la IA (additionalProperties). Soporte multi-proveedor (Anthropic, OpenAI y compatibles).",
-        "publishedAt": "2026-12-23T12:37:53.327Z"
+        "notes": "Rediseno completo: Resumen con 14 secciones y graficos (DIEC, Madurez, Prioridades), Fase 1 y Fase 2 de cuestionarios, generacion de organigramas por IA, exports PDF/Word en todas las pestanas, sectores configurables.",
+        "publishedAt": "2026-12-23T17:31:09.216Z"
       }
     },
     {
